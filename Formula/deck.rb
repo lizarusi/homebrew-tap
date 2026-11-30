@@ -10,9 +10,9 @@ class Deck < Formula
   # A bottle install needs neither the private source repo nor up-to-date
   # Command Line Tools. Rebuild per release: see CLAUDE.md "Releasing".
   bottle do
-    root_url "https://github.com/lizarusi/homebrew-tap/releases/download/deck-0.13.0"
-    rebuild 17
-    sha256 cellar: :any_skip_relocation, all: "837ec2a27d3376f349a0923dac80208af269f2f6e97f9ee5cf0480f67411a1cb"
+    root_url "https://github.com/lizarusi/homebrew-tap/releases/download/deck-0.14.0"
+    rebuild 18
+    sha256 cellar: :any_skip_relocation, all: "6e6ffadc186334ad462809b2d6cc40efbec6bcef4ca5e20188cef93f4d6fd5e0"
   end
 
   depends_on "fzf"
